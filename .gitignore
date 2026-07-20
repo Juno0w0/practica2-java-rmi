@@ -1,0 +1,13 @@
+# Clases compiladas
+*.class
+
+# Material criptográfico (no versionar: se regenera con scripts/generar-certs.sh)
+tls/
+*.jks
+*.crt
+*.p12
+
+# Temporales
+*~
+*.swp
+.DS_Store
